@@ -1,0 +1,38 @@
+name: Build VPN list
+
+on:
+  push:
+    paths:
+      - 'lists/**'
+      - '.github/workflows/update.yml'
+  workflow_dispatch:
+  schedule:
+    - cron: '0 3 * * *'
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Merge VPN lists
+        run: |
+          cat lists/*.txt \
+            | tr -d '\r' \
+            | sed '/^[[:space:]]*$/d' \
+            | sort -u > vpn-list.txt
+
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add vpn-list.txt
+          if ! git diff --cached --quiet; then
+            git commit -m "Update VPN list"
+            git push
+          fi
