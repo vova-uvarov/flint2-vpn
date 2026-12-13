@@ -22,8 +22,10 @@ jobs:
 
       - name: Merge VPN lists
         run: |
-          cat lists/*.txt \
-            | tr -d '\r' \
+          for file in lists/*.txt; do
+            cat "$file"
+            printf '\n'
+          done | tr -d '\r' \
             | sed '/^[[:space:]]*$/d' \
             | sort -u > vpn-list.txt
 
