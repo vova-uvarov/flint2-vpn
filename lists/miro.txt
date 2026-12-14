@@ -1,0 +1,7 @@
+miro.com
+miro-apps.com
+mirostatic.com
+onlinewhiteboard.com
+realtimeboard.com
+webwhiteboard.com
+api.stigg.io
