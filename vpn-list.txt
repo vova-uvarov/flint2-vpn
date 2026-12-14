@@ -1027,6 +1027,7 @@ algolia.net
 analytics.facebook.com
 android.chat.openai.com
 api.statsig.com
+api.stigg.io
 askfacebook.net
 askfacebook.org
 atdmt2.com
@@ -1565,6 +1566,9 @@ meta.com
 metaaiusercontent.com
 metaaivm.com
 midentsolutions.com
+miro-apps.com
+miro.com
+mirostatic.com
 mobilefacebook.com
 moneywithfacebook.com
 muscdn.com
@@ -1602,6 +1606,7 @@ oninstagram.com
 online-deals.net
 online-instagram.com
 onlineinstagram.com
+onlinewhiteboard.com
 openai-api.arkoselabs.com
 openai.com
 openai.com.cdn.cloudflare.net
@@ -1629,6 +1634,7 @@ reachtheworldonfacebook.com
 react.com
 reactjs.com
 reactjs.org
+realtimeboard.com
 recoiljs.org
 redkix.com
 rocksdb.com
@@ -1711,6 +1717,7 @@ viewpointsfromfacebook.com
 vine.co
 wa.me
 web-instagram.net
+webwhiteboard.com
 whatsapp-plus.info
 whatsapp-plus.me
 whatsapp-plus.net
