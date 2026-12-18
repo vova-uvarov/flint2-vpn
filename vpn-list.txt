@@ -1120,6 +1120,12 @@ dotfacebook.com
 dotfacebook.net
 draftjs.org
 e122475.dscg.akamaiedge.net
+eac-cdn.com
+easy.ac
+easyanticheat.net
+epicgames.com
+epicgames.dev
+epicgamescdn.com
 events.statsigapi.net
 expresswifi.com
 f8.com
@@ -1440,6 +1446,7 @@ flow.org
 flowtype.org
 fmcebook.com
 fnacebook.com
+fortnite.com
 forwarder.workos.com
 fosebook.com
 fpacebook.com
@@ -1757,6 +1764,7 @@ twttr.com
 twttr.net
 twvid.com
 tx.me
+unrealengine.com
 usercontent.dev
 vibes.ai
 viewpointsfromfacebook.com
