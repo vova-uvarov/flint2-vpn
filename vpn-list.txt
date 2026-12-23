@@ -1564,6 +1564,7 @@ instastyle.tv
 instgram.com
 intagram.com
 intagrm.com
+intellij.net
 intercom.io
 intercomcdn.com
 internet.org
@@ -1572,7 +1573,9 @@ ios.chat.openai.com
 ip6.static.sl-reverse.com
 ipstatp.com
 isnssdk.com
-jetbra.in
+jetbrains.ai
+jetbrains.cloud
+jetbrains.com
 js.intercomcdn.com
 js.stripe.com
 kingstagram.com
